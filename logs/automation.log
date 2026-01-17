@@ -1,0 +1,155 @@
+00:23:53.995 [TestNG-tests-2] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+00:28:11.161 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+00:28:12.277 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+00:28:12.286 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+00:28:13.252 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+00:28:13.285 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+00:28:13.306 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+00:28:13.417 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+00:28:13.824 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+00:28:13.828 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+00:28:13.830 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+00:28:13.944 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : ILJZQ
+00:28:14.080 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : YPBEW
+00:28:14.160 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : gQVVH@gmail.com
+00:28:14.233 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 6083697815
+00:28:14.341 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+00:28:14.392 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+00:28:15.244 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+00:28:15.244 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+00:28:15.276 [main] ERROR com.Opencart.testCases.TC001_AccountRegistration - Test Failed
+00:28:15.276 [main] DEBUG com.Opencart.testCases.TC001_AccountRegistration - Debug Logs...
+00:28:15.544 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+00:28:48.632 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+00:28:49.775 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+00:28:49.786 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+00:28:50.748 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+00:28:50.774 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+00:28:50.793 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+00:28:50.894 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+00:28:51.277 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+00:28:51.278 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+00:28:51.279 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+00:28:51.392 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : YOVSA
+00:28:51.494 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : JXQSB
+00:28:51.566 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : mgRKk@gmail.com
+00:28:51.631 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 5299462557
+00:28:51.745 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+00:28:51.813 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+00:28:52.677 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+00:28:52.678 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+00:28:52.956 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+00:29:13.316 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+00:29:14.628 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+00:29:14.638 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+00:29:15.771 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+00:29:15.815 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+00:29:15.843 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+00:29:15.963 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+00:29:16.457 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+00:29:16.460 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+00:29:16.461 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+00:29:16.543 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : DESUK
+00:29:16.604 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : PCXZL
+00:29:16.696 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : eTWRl@gmail.com
+00:29:16.793 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 2322369103
+00:29:16.912 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+00:29:16.969 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+00:29:17.908 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+00:29:17.908 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+00:29:18.356 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+00:30:20.814 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+00:30:21.861 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+00:30:21.871 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+00:30:23.005 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+00:30:23.054 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+00:30:23.085 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+00:30:23.194 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+00:30:23.703 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+00:30:23.705 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+00:30:23.706 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+00:30:23.803 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : USIRE
+00:30:23.875 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : ZPHII
+00:30:23.938 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : IsSFm@gmail.com
+00:30:24.028 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 3316625262
+00:30:24.130 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+00:30:24.189 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+00:30:26.334 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+00:30:26.334 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+00:30:26.618 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+17:37:32.807 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+17:37:35.615 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+17:37:35.625 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+17:37:37.238 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+17:37:37.302 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+17:37:37.330 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+17:37:37.453 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+17:37:37.958 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+17:37:37.972 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+17:37:37.981 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+17:37:38.062 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : OCVBW
+17:37:38.122 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : CDYKK
+17:37:38.190 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : AUpwr@gmail.com
+17:37:38.255 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 6790706886
+17:37:38.369 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+17:37:38.423 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+17:37:39.290 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+17:37:39.291 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+17:37:39.571 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+18:53:15.809 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+18:53:19.094 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+18:53:19.102 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+18:53:20.395 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+18:53:20.426 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+18:53:20.441 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+18:53:20.587 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+18:53:21.034 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+18:53:21.077 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+18:53:21.101 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+18:53:21.178 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : FIJDP
+18:53:21.243 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : OSHMX
+18:53:21.318 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : pKlgn@gmail.com
+18:53:21.385 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 5861621947
+18:53:21.501 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+18:53:21.550 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+18:53:22.408 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+18:53:22.409 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+18:53:22.655 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+19:06:42.181 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+19:06:43.993 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+19:06:44.014 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+19:06:45.391 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+19:06:45.479 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+19:06:45.496 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+19:06:45.631 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+19:06:46.043 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+19:06:46.050 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+19:06:46.052 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+19:06:46.135 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : GKFWT
+19:06:46.198 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : JMEFQ
+19:06:46.285 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : qzBGJ@gmail.com
+19:06:46.371 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 6992507666
+19:06:46.592 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+19:06:46.692 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+19:06:47.691 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+19:06:47.691 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+19:06:48.136 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
+19:11:27.421 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Property file laoded successfully
+19:11:28.673 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Chrome driver initiated
+19:11:28.686 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Cookieds deleted
+19:11:30.451 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Navigated to URL
+19:11:30.481 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - window maximized
+19:11:30.502 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - ***** Starting Execution for TC001_AccountRegistration *****
+19:11:30.605 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on my account
+19:11:31.092 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Regster element
+19:11:31.103 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - created object for RegistrationPage
+19:11:31.105 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Providing customer details
+19:11:31.191 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - First Name Entered : FDJMS
+19:11:31.257 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Last Name Entered : RHGMH
+19:11:31.329 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - E-mail Entered : TTahO@gmail.com
+19:11:31.401 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Telephone Entered : 0326901921
+19:11:31.509 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Password Entered : 
+19:11:31.564 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on CheckBoxPrivacyPolicy
+19:11:32.640 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Clicked on Submit button
+19:11:32.640 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - Validating ConfirmationMsg
+19:11:32.893 [main] INFO  com.Opencart.testCases.TC001_AccountRegistration - All windows closed
